@@ -238,7 +238,7 @@ The following script implements **Integrated Gradients** to provide interpretabi
 
 ## Results
 Script execution will create `results/` folder where images, csv files will be placed.  
-All pre-generated results from the paper are publicly available at: https://usp2022.epizy.com/ppg/paper/  
+All pre-generated results from the paper are publicly available at: https://nastava.site.je/ppg/  
 
 Results folder will have files like this:
 ```bash
